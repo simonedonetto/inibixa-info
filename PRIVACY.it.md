@@ -2,75 +2,113 @@
 
 [English](PRIVACY.md) · Italiano · [Español](PRIVACY.es.md)
 
-Versione del 30 dicembre 2026, valida per INIBIXA Mail 1.7.0 e successive.
+Versione del 30 dicembre 2026, valida per INIBIXA Mail 1.8.2 e successive.
 
-Autore e responsabile di questa informativa: Simone Donetto. Contatto: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
+Questa informativa spiega quali dati tratta l'applicazione INIBIXA Mail per Windows, dove si trovano, a chi vengono comunicati e quali diritti ha l'utente. È redatta ai sensi degli articoli 12 e 13 del Regolamento (UE) 2016/679 (GDPR).
 
-## In breve
+## 1. Titolare del trattamento
 
-INIBIXA Mail è un programma di posta per Windows. Lavora sul tuo PC e parla direttamente con i servizi di posta che colleghi. Non ha server propri, non mostra pubblicità e non raccoglie statistiche. L'autore non riceve la tua posta, le tue password o i tuoi indirizzi, e non può leggerli.
+Simone Donetto, Italia (di seguito «l'autore»). Contatto: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
 
-## Che cosa resta sul tuo PC
+L'autore è titolare del trattamento per i dati descritti ai punti 5 e 6. Per i dati che restano sul PC o passano tra il PC e i servizi di posta non svolge alcun trattamento: non riceve la posta dell'utente e non ne decide l'uso.
 
-| Dato | Dove | Come è protetto |
+## 2. In sintesi
+
+- L'applicazione funziona sul PC dell'utente e comunica direttamente con i servizi di posta che l'utente collega.
+- L'autore non dispone di server attraverso cui passi la posta. Non riceve messaggi, password o indirizzi e non può leggerli.
+- L'applicazione non contiene pubblicità, non raccoglie statistiche e non traccia l'utente.
+
+## 3. Dati conservati sul PC
+
+| Dato | Dove si trova | Protezione |
 |---|---|---|
-| Messaggi, bozze, indirizzi, firme, impostazioni | Archivio dell'app | Cifrato |
-| Allegati scaricati o da inviare | Cartella dell'app | Cifrati, uno per uno |
-| Password degli account, consensi, chiave dei dati | Gestione credenziali di Windows | Da Windows, legati al tuo utente |
-| Copie di sicurezza di account, bozze e posta in uscita | Cartella dell'app | Cifrate |
-| Registro tecnico degli errori | Cartella dell'app | In chiaro, senza testi, indirizzi o password. Non viene mai inviato |
+| Messaggi, bozze, indirizzi, firme, impostazioni | Archivio dell'applicazione | Cifrato |
+| Allegati scaricati o da inviare | Cartella dell'applicazione | Cifrati singolarmente |
+| Password degli account, autorizzazioni di accesso, chiave dei dati | Gestione credenziali di Windows | Affidata a Windows e legata all'utente di Windows |
+| Copie di sicurezza di account, bozze e posta in uscita | Cartella dell'applicazione | Cifrate |
+| Registro tecnico degli errori | Cartella dell'applicazione | Non cifrato. Non contiene testi, indirizzi o password e non viene mai inviato |
 
-La cifratura protegge se qualcuno prende il disco o usa un altro utente del PC. Non protegge da chi usa il tuo stesso utente di Windows, né da un programma dannoso avviato da te.
+La cifratura protegge i dati se qualcuno sottrae il disco o usa un altro utente dello stesso PC. Non li protegge da chi usa lo stesso utente di Windows, né da un programma dannoso eseguito dall'utente.
 
-Restano fuori dalla cifratura:
+Non sono coperti dalla cifratura:
 
-- un **allegato che apri** con un altro programma: sta in una cartella provvisoria fino alla chiusura dell'app;
-- ciò che **salvi, stampi o copi** tu;
-- le **notifiche**: di base dicono solo che c'è posta nuova. Se scegli di mostrare mittente e oggetto, passano a Windows, che può mostrarli anche a schermo bloccato e conservarli nel centro notifiche. Il testo del messaggio non c'è mai. Si cambia, o si spegne tutto, in Impostazioni › Notifiche. La scelta vale per le notifiche nuove: quelle già arrivate si tolgono dal centro notifiche;
+- gli **allegati aperti** con un altro programma, che restano in una cartella provvisoria fino alla chiusura dell'applicazione;
+- ciò che l'utente **salva, stampa o copia**;
+- le **notifiche**. Se non si cambia l'impostazione, indicano soltanto che è arrivata nuova posta. Se l'utente sceglie di mostrare mittente e oggetto, queste informazioni passano a Windows, che può mostrarle anche a schermo bloccato e conservarle nel centro notifiche. Il testo del messaggio non vi compare mai. La scelta si modifica in Impostazioni › Notifiche e vale per le notifiche successive: quelle già ricevute si rimuovono dal centro notifiche;
 - i file di lavoro del **motore web di Windows** (WebView2), che mostra i messaggi in modalità privata.
 
-## Con chi comunica l'app
+## 4. Comunicazioni verso l'esterno
 
-- **I servizi di posta che colleghi** (Apple, Google, Microsoft o un altro): per ricevere, inviare e ordinare la posta, sempre con una connessione cifrata. Ricevono ciò che ricevono da qualunque programma di posta, compreso il tuo indirizzo di rete. Mentre scrivi, la bozza si salva anche nella cartella Bozze del tuo account, prima dell'invio.
-- **La pagina di accesso di Microsoft**, se colleghi un account Outlook, Hotmail o Live: entri lì, nel tuo browser, dove l'indirizzo che hai scritto è già pronto. L'app non vede mai la tua password: riceve l'indirizzo dell'account e un permesso per leggere e inviare la tua posta, e lo conserva in Gestione credenziali di Windows. Puoi toglierlo quando vuoi nella [pagina del tuo account Microsoft](https://microsoft.com/consent).
-- **Il dominio del tuo indirizzo**, quando aggiungi un account di un servizio che l'app non conosce già: per trovare i server giusti chiede informazioni sulla parte dopo la chiocciola al servizio DNS usato dal tuo PC e prova a collegarsi a quel dominio, con connessioni cifrate. In questa ricerca non manda il tuo indirizzo completo né la password.
-- **I siti che ospitano le immagini di un messaggio**, solo se scegli di mostrarle. Di base sono bloccate, perché dicono a chi scrive quando e da dove hai aperto il messaggio.
-- **I siti dei collegamenti che apri**: si aprono nel tuo browser, che segue le sue regole.
-- **Microsoft**: l'app si scarica e si aggiorna dal Microsoft Store. INIBIXA Mail è gratuita: non chiede pagamenti e non controlla licenze.
+L'applicazione comunica soltanto con i seguenti soggetti.
 
-Windows, WebView2 e Microsoft Store sono di Microsoft e possono raccogliere dati per conto loro, secondo le loro informative. INIBIXA Mail chiede a Windows di non segnalare i suoi arresti anomali e spegne nel motore web il controllo degli indirizzi e l'invio dei file di errore.
+- **I servizi di posta collegati dall'utente** (Apple, Google, Microsoft o altri), per ricevere, inviare e ordinare la posta. La connessione è sempre cifrata. Questi servizi ricevono ciò che ricevono da qualunque programma di posta, compreso l'indirizzo di rete (IP). Mentre l'utente scrive, la bozza viene salvata anche nella cartella Bozze del suo account, prima dell'invio.
+- **La pagina di accesso di Microsoft**, se l'utente collega un account Outlook, Hotmail o Live. L'accesso avviene nel browser, dove l'indirizzo già scritto nell'applicazione risulta inserito. L'applicazione non vede la password: riceve l'indirizzo dell'account e un'autorizzazione a leggere e inviare la posta, che conserva in Gestione credenziali di Windows. L'autorizzazione si può revocare in ogni momento dalla [pagina dell'account Microsoft](https://microsoft.com/consent).
+- **Il dominio dell'indirizzo di posta**, quando si aggiunge un account di un servizio che l'applicazione non conosce. Per individuare i server corretti, l'applicazione interroga il servizio DNS usato dal PC sulla parte dell'indirizzo che segue la chiocciola e prova a collegarsi a quel dominio con connessioni cifrate. In questa ricerca non trasmette l'indirizzo completo né la password.
+- **I siti che ospitano le immagini contenute in un messaggio**, soltanto se l'utente sceglie di mostrarle. Se non si cambia l'impostazione sono bloccate, perché possono rivelare al mittente quando e da dove il messaggio è stato aperto.
+- **I siti dei collegamenti aperti dall'utente**, compresi i collegamenti al sito di INIBIXA Mail. Si aprono nel browser, che segue le proprie regole.
+- **Microsoft**, da cui l'applicazione si scarica e si aggiorna tramite Microsoft Store. L'applicazione è gratuita: non richiede pagamenti e non verifica licenze.
 
-Se chiudi la finestra, l'app può restare attiva accanto all'orologio e continuare a ricevere la posta. Si spegne in Impostazioni › Notifiche. L'avvio insieme a Windows è spento finché non lo scegli.
+Windows, WebView2 e Microsoft Store appartengono a Microsoft, che può raccogliere dati per proprio conto secondo le proprie informative. INIBIXA Mail chiede a Windows di non segnalare i propri arresti anomali e disattiva, nel motore web, il controllo degli indirizzi e l'invio dei file di errore.
 
-## Che cosa riceve l'autore
+Quando si chiude la finestra, l'applicazione può restare attiva accanto all'orologio e continuare a ricevere la posta. L'opzione si disattiva in Impostazioni › Notifiche. L'avvio insieme a Windows è disattivato finché l'utente non lo sceglie.
 
-Dall'app, nulla. Dal Microsoft Store riceve dati riassuntivi su download, uso e recensioni. Microsoft può mostrargli anche segnalazioni tecniche di errore raccolte da Windows, se sul tuo PC sono attive: l'app chiede a Windows di non crearle.
+## 5. Dati trattati dall'autore
 
-Se scrivi all'autore per chiedere aiuto, usa il tuo indirizzo e ciò che gli mandi solo per risponderti. Cancella la conversazione entro 12 mesi dall'ultima risposta, o prima se glielo chiedi. Scrivere è una tua scelta: senza un indirizzo, però, non può risponderti. Non mandare password o messaggi altrui.
+**Dall'applicazione l'autore non riceve alcun dato.** I dati descritti ai punti 3 e 4 restano sul PC o passano direttamente tra il PC e i soggetti indicati.
 
-La casella dell'autore è ospitata da Google (Gmail), che tratta quei messaggi per fornire il servizio e può farlo anche fuori dall'Unione europea, secondo la sua [informativa](https://policies.google.com/privacy?hl=it) e con le [garanzie sui trasferimenti](https://policies.google.com/privacy/frameworks?hl=it) che vi descrive. L'autore non passa i tuoi dati ad altri e non prende decisioni automatiche né crea profili.
+**Microsoft Store** fornisce all'autore dati aggregati su download e uso. Microsoft può mostrargli anche segnalazioni tecniche di errore raccolte da Windows, se sono attive sul PC; l'applicazione chiede a Windows di non crearle.
 
-Base di questo trattamento: rispondere a chi usa o vuole usare l'app (articolo 6, paragrafo 1, lettera b, del Regolamento UE 2016/679) e, negli altri casi, il legittimo interesse a rispondere a chi scrive e a correggere i difetti segnalati (lettera f). Puoi chiedere accesso, correzione, cancellazione, limitazione, portabilità e opporti, scrivendo al contatto qui sopra. Puoi anche fare reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+**Recensioni.** Chi pubblica una recensione nel Microsoft Store mostra all'autore il nome usato nello Store, il Paese, il testo, il voto, la data e la versione dell'applicazione. L'autore usa questi dati soltanto per leggere la recensione, rispondere e correggere i difetti segnalati, in base al legittimo interesse a farlo (articolo 6, paragrafo 1, lettera f), del GDPR). Le consulta nel sito di Microsoft e non ne crea copie. Le recensioni e le risposte pubbliche sono visibili a tutti e restano nello Store per il tempo e secondo le regole stabiliti da Microsoft.
 
-Per la posta che leggi e scrivi, i servizi che la ospitano trattano i dati secondo le loro informative.
+**Richieste di assistenza.** Se l'utente scrive all'autore, valgono le regole seguenti.
 
-## Come vedere i tuoi dati
+| Aspetto | Regola |
+|---|---|
+| Dati trattati | Indirizzo di posta e contenuto dei messaggi inviati all'autore |
+| Finalità | Rispondere e, se necessario, correggere i difetti segnalati |
+| Base giuridica | Richieste di chi usa o intende usare l'applicazione: articolo 6, paragrafo 1, lettera b), del GDPR. Altri casi: legittimo interesse a rispondere a chi scrive e a correggere i difetti, lettera f) |
+| Conservazione | Al massimo 12 mesi dall'ultima risposta, o meno se l'utente chiede prima la cancellazione |
+| Fornitore del servizio di posta | Google (Gmail), che ospita la casella dell'autore. Può trattare i dati anche fuori dall'Unione europea, secondo la propria [informativa](https://policies.google.com/privacy?hl=it) e con le [garanzie per i trasferimenti](https://policies.google.com/privacy/frameworks?hl=it) che vi sono descritte |
 
-Leggi tutto dall'app: posta, bozze, firme e impostazioni. La posta è anche sul sito del tuo servizio. I file su disco sono cifrati e fuori dall'app non si leggono.
+Scrivere all'autore è facoltativo; senza un indirizzo, però, non è possibile ricevere risposta. Si prega di non inviare password né messaggi di altre persone. L'autore comunica i dati soltanto al fornitore indicato nella tabella e, se la legge lo impone, alle autorità. Non li vende, non prende decisioni automatizzate e non crea profili.
 
-## Come cancellare tutto
+## 6. Il sito di INIBIXA Mail
 
-- **Un account**: Impostazioni › Account › Scollega. Toglie da questo PC la sua posta, i suoi allegati e la sua password. Sul server non cambia nulla.
-- **Tutto**: Impostazioni › Lettura e privacy › Elimina tutti i dati. Fallo **prima** di disinstallare: Windows toglie i file dell'app, ma non le voci in Gestione credenziali.
-- **Un messaggio per sempre**: eliminandolo dal cestino sparisce anche dal server, quindi da tutti i tuoi dispositivi.
-- **L'autorizzazione**: elimina la password per le app dalla pagina del tuo account Apple o Google, o il permesso da quella del tuo account Microsoft. L'app non può farlo.
+Il sito non usa cookie, non raccoglie statistiche e non carica contenuti da altri siti. È ospitato da Cloudflare, che per mostrarne e proteggerne le pagine tratta l'indirizzo di rete e i dati tecnici di chi le visita. Lo fa per conto dell'autore, come responsabile del trattamento, in base a un [accordo sul trattamento dei dati](https://www.cloudflare.com/cloudflare-customer-dpa/). Per alcune finalità proprie, come la sicurezza della sua rete, agisce invece come titolare autonomo. Le finalità e i tempi di conservazione sono descritti nell'[informativa di Cloudflare](https://www.cloudflare.com/privacypolicy/). Per i trasferimenti fuori dall'Unione europea Cloudflare dichiara di aderire al quadro UE-USA per la protezione dei dati (*Data Privacy Framework*) e di applicare le clausole contrattuali standard, [descritte in questa pagina](https://www.cloudflare.com/trust-hub/gdpr/). L'autore non raccoglie e non conserva dati sulle visite. La base giuridica è il legittimo interesse a rendere disponibile il sito in modo sicuro (articolo 6, paragrafo 1, lettera f), del GDPR).
 
-Su un disco SSD nessun programma può garantire che un dato cancellato non sia recuperabile con strumenti speciali.
+## 7. Diritti dell'utente
 
-## Minori
+I diritti seguenti riguardano i dati che l'autore riceve, descritti ai punti 5 e 6. Per esercitarli basta scrivere al contatto indicato al punto 1; non costa nulla e l'autore risponde entro un mese. L'utente può chiedere:
 
-INIBIXA Mail non si rivolge ai bambini e non chiede l'età.
+- **accesso**: sapere se l'autore ha suoi dati e riceverne una copia;
+- **rettifica**: correggere dati sbagliati o incompleti;
+- **cancellazione**: far eliminare i propri dati;
+- **limitazione**: far sospendere l'uso dei dati, per esempio mentre se ne verifica l'esattezza;
+- **portabilità**: ricevere in un formato di uso comune i dati trattati in base all'articolo 6, paragrafo 1, lettera b).
 
-## Modifiche
+**Diritto di opposizione.** Quando la base giuridica è il legittimo interesse, l'utente può opporsi al trattamento in ogni momento, per motivi legati alla sua situazione particolare. L'autore smette di usare quei dati, salvo che dimostri motivi legittimi cogenti che prevalgono sui diritti dell'utente, oppure che i dati servano per accertare, esercitare o difendere un diritto in sede giudiziaria.
 
-Se una versione nuova cambia ciò che è scritto qui, questa pagina si aggiorna prima della sua uscita, con la data.
+**Reclamo.** L'utente può rivolgersi all'autorità di controllo del Paese in cui vive, in cui lavora o in cui ritiene sia avvenuta la violazione. In Italia è il [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+
+Per la posta, i diritti si esercitano presso il servizio che la ospita: l'autore non la riceve e non può consultarla, correggerla o cancellarla.
+
+## 8. Accesso ai dati e cancellazione
+
+L'utente consulta i propri dati direttamente nell'applicazione. La posta è disponibile anche sul sito del servizio che la ospita. I file sul disco sono cifrati e non sono leggibili fuori dall'applicazione.
+
+Per cancellare i dati:
+
+- **Un account**: Impostazioni › Account › Scollega. Rimuove da questo PC la posta, gli allegati e la password dell'account. Sul server non cambia nulla.
+- **Tutti i dati**: Impostazioni › Lettura e privacy › Elimina tutti i dati. Va fatto **prima** di disinstallare l'applicazione, perché Windows ne rimuove i file ma non le voci in Gestione credenziali.
+- **Un messaggio, definitivamente**: eliminandolo dal cestino viene rimosso anche dal server e quindi da tutti i dispositivi dell'utente.
+- **L'autorizzazione di accesso**: si revoca dalla pagina dell'account Apple o Google, eliminando la password per le app, o dalla pagina dell'account Microsoft. L'applicazione non può farlo al posto dell'utente.
+
+La cancellazione non riguarda ciò che si trova fuori dall'applicazione: file salvati o stampati, allegati ancora aperti con altri programmi e dati conservati dai servizi di posta. Su un disco SSD nessun programma può garantire che un dato cancellato non sia recuperabile con strumenti specializzati.
+
+## 9. Minori
+
+INIBIXA Mail non è rivolta ai bambini e non chiede l'età dell'utente.
+
+## 10. Modifiche
+
+Se una nuova versione dell'applicazione modifica quanto descritto qui, l'informativa viene aggiornata prima della pubblicazione di quella versione, con la nuova data.
