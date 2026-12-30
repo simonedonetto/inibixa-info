@@ -1,72 +1,74 @@
-# Informativa sulla privacy di INIBIXA Mail
+# INIBIXA Mail privacy policy
 
-Versione del 30 dicembre 2026, valida per INIBIXA Mail 1.5.0 e successive.
+English · [Italiano](PRIVACY.it.md) · [Español](PRIVACY.es.md)
 
-Autore e responsabile di questa informativa: Simone Donetto. Contatto: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
+Version of 30 December 2026, valid for INIBIXA Mail 1.6.0 and later.
 
-## In breve
+Author and data controller for this policy: Simone Donetto, Italy. Contact: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
 
-INIBIXA Mail è un programma di posta per Windows. Lavora sul tuo PC e parla direttamente con i servizi di posta che colleghi. Non ha server propri, non mostra pubblicità e non raccoglie statistiche. L'autore non riceve la tua posta, le tue password o i tuoi indirizzi, e non può leggerli.
+## In short
 
-## Che cosa resta sul tuo PC
+INIBIXA Mail is an email program for Windows. It works on your PC and talks directly to the mail services you connect. It has no servers of its own, shows no ads and collects no statistics. The author does not receive your mail, your passwords or your addresses, and cannot read them.
 
-| Dato | Dove | Come è protetto |
+## What stays on your PC
+
+| Data | Where | How it is protected |
 |---|---|---|
-| Messaggi, bozze, indirizzi, firme, impostazioni | Archivio dell'app | Cifrato |
-| Allegati scaricati o da inviare | Cartella dell'app | Cifrati, uno per uno |
-| Password per le app, consensi, chiave dei dati | Gestione credenziali di Windows | Da Windows, legati al tuo utente |
-| Copie di sicurezza di account, bozze e posta in uscita | Cartella dell'app | Cifrate |
-| Registro tecnico degli errori | Cartella dell'app | In chiaro, senza testi, indirizzi o password. Non viene mai inviato |
+| Messages, drafts, addresses, signatures, settings | The app's archive | Encrypted |
+| Attachments, downloaded or waiting to be sent | The app's folder | Encrypted, one by one |
+| App passwords, sign-in consents, data key | Windows Credential Manager | By Windows, tied to your user account |
+| Safety copies of accounts, drafts and outgoing mail | The app's folder | Encrypted |
+| Technical error log | The app's folder | Not encrypted, with no message text, addresses or passwords. It is never sent |
 
-La cifratura protegge se qualcuno prende il disco o usa un altro utente del PC. Non protegge da chi usa il tuo stesso utente di Windows, né da un programma dannoso avviato da te.
+Encryption protects you if someone takes the disk or uses another user account on the PC. It does not protect you from someone using your own Windows account, or from malicious software you run.
 
-Restano fuori dalla cifratura:
+These are not covered by the encryption:
 
-- un **allegato che apri** con un altro programma: sta in una cartella provvisoria fino alla chiusura dell'app;
-- ciò che **salvi, stampi o copi** tu;
-- le **notifiche**: mittente e oggetto passano a Windows, che può mostrarli anche a schermo bloccato e conservarli nel centro notifiche. Il testo del messaggio non c'è mai. Puoi nascondere mittente e oggetto, o spegnerle, in Impostazioni › Notifiche. La scelta vale per le notifiche nuove: quelle già arrivate si tolgono dal centro notifiche;
-- i file di lavoro del **motore web di Windows** (WebView2), che mostra i messaggi in modalità privata.
+- an **attachment you open** with another program: it stays in a temporary folder until the app is closed;
+- anything you **save, print or copy**;
+- **notifications**: by default they only say that there is new mail. If you choose to show sender and subject, they are passed to Windows, which can show them even on the lock screen and keep them in the notification center. The message text is never included. You can change this, or turn notifications off, in Settings › Notifications. The choice applies to new notifications: those already received are cleared from the notification center;
+- the working files of the **Windows web engine** (WebView2), which shows messages in private mode.
 
-## Con chi comunica l'app
+## Who the app talks to
 
-- **I servizi di posta che colleghi** (Apple, Google o un altro): per ricevere, inviare e ordinare la posta, sempre con una connessione cifrata. Ricevono ciò che ricevono da qualunque programma di posta, compreso il tuo indirizzo di rete. Mentre scrivi, la bozza si salva anche nella cartella Bozze del tuo account, prima dell'invio.
-- **I siti che ospitano le immagini di un messaggio**, solo se scegli di mostrarle. Di base sono bloccate, perché dicono a chi scrive quando e da dove hai aperto il messaggio.
-- **I siti dei collegamenti che apri**: si aprono nel tuo browser, che segue le sue regole.
-- **Microsoft**: l'app si scarica e si aggiorna dal Microsoft Store. INIBIXA Mail è gratuita: non chiede pagamenti e non controlla licenze.
+- **The mail services you connect** (Apple, Google or another): to receive, send and sort your mail, always over an encrypted connection. They receive what they would receive from any email program, including your network address. While you write, the draft is also saved in the Drafts folder of your account, before you send it.
+- **The sites that host the images in a message**, only if you choose to show them. They are blocked by default, because they tell the sender when and from where you opened the message.
+- **The sites of the links you open**: they open in your browser, which follows its own rules.
+- **Microsoft**: the app is downloaded and updated from the Microsoft Store. INIBIXA Mail is free: it asks for no payment and checks no license.
 
-Windows, WebView2 e Microsoft Store sono di Microsoft e possono raccogliere dati per conto loro, secondo le loro informative. INIBIXA Mail chiede a Windows di non segnalare i suoi arresti anomali e spegne nel motore web il controllo degli indirizzi e l'invio dei file di errore.
+Windows, WebView2 and the Microsoft Store belong to Microsoft and may collect data on their own account, under their own policies. INIBIXA Mail asks Windows not to report its crashes, and turns off address checking and error file uploads in the web engine.
 
-Se chiudi la finestra, l'app può restare attiva accanto all'orologio e continuare a ricevere la posta. Si spegne in Impostazioni › Notifiche. L'avvio insieme a Windows è spento finché non lo scegli.
+If you close the window, the app can stay active next to the clock and keep receiving mail. You can turn this off in Settings › Notifications. Starting with Windows is off until you choose it.
 
-## Che cosa riceve l'autore
+## What the author receives
 
-Dall'app, nulla. Dal Microsoft Store riceve dati riassuntivi su download, uso e recensioni. Microsoft può mostrargli anche segnalazioni tecniche di errore raccolte da Windows, se sul tuo PC sono attive: l'app chiede a Windows di non crearle.
+From the app, nothing. From the Microsoft Store, the author receives aggregated data about downloads, usage and reviews. Microsoft may also show the author technical error reports collected by Windows, if they are enabled on your PC: the app asks Windows not to create them.
 
-Se scrivi all'autore per chiedere aiuto, usa il tuo indirizzo e ciò che gli mandi solo per risponderti. Cancella la conversazione entro 12 mesi dall'ultima risposta. Scrivere è una tua scelta: senza un indirizzo, però, non può risponderti. Non mandare password o messaggi altrui.
+If you write to the author for help, your address and what you send are used only to answer you. The conversation is deleted within 12 months of the last reply, or sooner if you ask. Writing is your choice, but without an address the author cannot answer. Do not send passwords or other people's messages.
 
-La casella dell'autore è ospitata da Google (Gmail), che tratta quei messaggi per fornire il servizio e può farlo anche fuori dall'Unione europea, secondo la sua [informativa](https://policies.google.com/privacy?hl=it). L'autore non passa i tuoi dati ad altri e non prende decisioni automatiche né crea profili.
+The author's mailbox is hosted by Google (Gmail), which processes those messages to provide the service and may do so outside the European Union, under its [policy](https://policies.google.com/privacy) and with the [safeguards for data transfers](https://policies.google.com/privacy/frameworks) it describes. The author does not pass your data to anyone else, and makes no automated decisions or profiles.
 
-Base di questo trattamento: rispondere a chi usa o vuole usare l'app (articolo 6, paragrafo 1, lettera b, del Regolamento UE 2016/679) e, negli altri casi, il legittimo interesse a rispondere a chi scrive e a correggere i difetti segnalati (lettera f). Puoi chiedere accesso, correzione, cancellazione, limitazione, portabilità e opporti, scrivendo al contatto qui sopra. Puoi anche fare reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+Legal basis: answering people who use or want to use the app (Article 6(1)(b) of Regulation (EU) 2016/679) and, in other cases, the legitimate interest in answering those who write and in fixing reported defects (Article 6(1)(f)). You can ask for access, correction, deletion, restriction and portability, and you can object, by writing to the contact above. You can also complain to your data protection authority; in Italy it is the [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
 
-Per la posta che leggi e scrivi, i servizi che la ospitano trattano i dati secondo le loro informative.
+For the mail you read and write, the services that host it process data under their own policies.
 
-## Come vedere i tuoi dati
+## How to see your data
 
-Leggi tutto dall'app: posta, bozze, firme e impostazioni. La posta è anche sul sito del tuo servizio. I file su disco sono cifrati e fuori dall'app non si leggono.
+You read everything in the app: mail, drafts, signatures and settings. Your mail is also on your mail service's website. The files on disk are encrypted and cannot be read outside the app.
 
-## Come cancellare tutto
+## How to delete everything
 
-- **Un account**: Impostazioni › Account › Scollega. Toglie da questo PC la sua posta, i suoi allegati e la sua password. Sul server non cambia nulla.
-- **Tutto**: Impostazioni › Lettura e privacy › Elimina tutti i dati. Fallo **prima** di disinstallare: Windows toglie i file dell'app, ma non le voci in Gestione credenziali.
-- **Un messaggio per sempre**: eliminandolo dal cestino sparisce anche dal server, quindi da tutti i tuoi dispositivi.
-- **L'autorizzazione**: elimina la password per le app dalla pagina del tuo account Apple o Google. L'app non può farlo.
+- **One account**: Settings › Accounts › Disconnect. This removes its mail, attachments and password from this PC. Nothing changes on the server.
+- **Everything**: Settings › Reading and privacy › Delete all data. Do this **before** uninstalling: Windows removes the app's files, but not the entries in Credential Manager.
+- **One message forever**: deleting it from the trash also removes it from the server, and so from all your devices.
+- **The authorization**: delete the app password on your Apple or Google account page. The app cannot do this for you.
 
-Su un disco SSD nessun programma può garantire che un dato cancellato non sia recuperabile con strumenti speciali.
+On an SSD, no program can guarantee that deleted data cannot be recovered with special tools.
 
-## Minori
+## Children
 
-INIBIXA Mail non si rivolge ai bambini e non chiede l'età.
+INIBIXA Mail is not aimed at children and does not ask for age.
 
-## Modifiche
+## Changes
 
-Se una versione nuova cambia ciò che è scritto qui, questa pagina si aggiorna prima della sua uscita, con la data.
+If a new version changes what is written here, this page is updated before that version is released, with the date.

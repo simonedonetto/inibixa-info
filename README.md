@@ -1,10 +1,12 @@
 # INIBIXA Mail
 
-Programma di posta gratuito per Windows, di Simone Donetto. Riunisce iCloud, Gmail e altre caselle IMAP in una finestra sola.
+A free email program for Windows, by Simone Donetto. It brings your mailboxes together in one window, in English, Italian and Spanish. It works with email services that allow IMAP and SMTP access.
 
-- [Informativa sulla privacy](PRIVACY.md)
-- [Condizioni d'uso](TERMINI.md)
+| | English | Italiano | Español |
+|---|---|---|---|
+| Privacy | [Privacy policy](PRIVACY.md) | [Informativa](PRIVACY.it.md) | [Política de privacidad](PRIVACY.es.md) |
+| Terms | [Terms of use](TERMS.md) | [Condizioni d'uso](TERMS.it.md) | [Condiciones de uso](TERMS.es.md) |
 
-Aiuto e domande sulla privacy: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com). Non mandare password.
+Help and privacy questions: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com). Never send passwords.
 
-INIBIXA Mail non è legata ad Apple, Google o Microsoft. I nomi e i marchi citati sono dei rispettivi proprietari.
+INIBIXA Mail is an independent app and is not affiliated with Apple, Google or Microsoft. All names and trademarks belong to their owners.

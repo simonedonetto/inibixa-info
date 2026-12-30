@@ -1,5 +1,7 @@
 # Condizioni d'uso di INIBIXA Mail
 
+[English](TERMS.md) · Italiano · [Español](TERMS.es.md)
+
 Versione del 30 dicembre 2026.
 
 Valgono insieme alle condizioni standard del Microsoft Store (*Standard Application License Terms*), che si applicano quando l'autore non ne indica altre. Se una regola di qui è meno favorevole ai diritti che la legge dà ai consumatori, vale la legge.
