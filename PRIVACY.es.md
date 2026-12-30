@@ -2,7 +2,7 @@
 
 [English](PRIVACY.md) · [Italiano](PRIVACY.it.md) · Español
 
-Versión del 30 de diciembre de 2026, válida para INIBIXA Mail 1.6.0 y posteriores.
+Versión del 30 de diciembre de 2026, válida para INIBIXA Mail 1.7.0 y posteriores.
 
 Autor y responsable del tratamiento: Simone Donetto, Italia. Contacto: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
 
@@ -16,7 +16,7 @@ INIBIXA Mail es un programa de correo para Windows. Funciona en tu PC y habla di
 |---|---|---|
 | Mensajes, borradores, direcciones, firmas, configuración | Archivo de la aplicación | Cifrado |
 | Archivos adjuntos descargados o por enviar | Carpeta de la aplicación | Cifrados, uno por uno |
-| Contraseñas de aplicación, permisos de acceso, clave de los datos | Administrador de credenciales de Windows | Por Windows, ligados a tu usuario |
+| Contraseñas de las cuentas, permisos de acceso, clave de los datos | Administrador de credenciales de Windows | Por Windows, ligados a tu usuario |
 | Copias de seguridad de cuentas, borradores y correo por enviar | Carpeta de la aplicación | Cifradas |
 | Registro técnico de errores | Carpeta de la aplicación | Sin cifrar, sin textos, direcciones ni contraseñas. Nunca se envía |
 
@@ -31,7 +31,9 @@ Quedan fuera del cifrado:
 
 ## Con quién se comunica la aplicación
 
-- **Los servicios de correo que conectas** (Apple, Google u otro): para recibir, enviar y ordenar el correo, siempre con una conexión cifrada. Reciben lo mismo que de cualquier programa de correo, incluida tu dirección de red. Mientras escribes, el borrador se guarda también en la carpeta Borradores de tu cuenta, antes de enviarlo.
+- **Los servicios de correo que conectas** (Apple, Google, Microsoft u otro): para recibir, enviar y ordenar el correo, siempre con una conexión cifrada. Reciben lo mismo que de cualquier programa de correo, incluida tu dirección de red. Mientras escribes, el borrador se guarda también en la carpeta Borradores de tu cuenta, antes de enviarlo.
+- **La página de acceso de Microsoft**, si conectas una cuenta de Outlook, Hotmail o Live: entras allí, en tu navegador, donde la dirección que has escrito ya aparece. La aplicación nunca ve tu contraseña: recibe la dirección de la cuenta y un permiso para leer y enviar tu correo, y lo guarda en el Administrador de credenciales de Windows. Puedes retirarlo cuando quieras en la [página de tu cuenta de Microsoft](https://microsoft.com/consent).
+- **El dominio de tu dirección**, cuando añades una cuenta de un servicio que la aplicación no conoce todavía: para encontrar los servidores correctos pregunta al servicio DNS que usa tu PC por la parte que va después de la arroba e intenta conectarse a ese dominio, con conexiones cifradas. En esta búsqueda no envía tu dirección completa ni tu contraseña.
 - **Los sitios que alojan las imágenes de un mensaje**, solo si eliges mostrarlas. Por defecto están bloqueadas, porque dicen a quien escribe cuándo y desde dónde has abierto el mensaje.
 - **Los sitios de los enlaces que abres**: se abren en tu navegador, que sigue sus propias reglas.
 - **Microsoft**: la aplicación se descarga y se actualiza desde Microsoft Store. INIBIXA Mail es gratuita: no pide pagos y no comprueba licencias.
@@ -61,7 +63,7 @@ Lo lees todo en la aplicación: correo, borradores, firmas y configuración. El 
 - **Una cuenta**: Configuración › Cuentas › Desconectar. Quita de este PC su correo, sus archivos adjuntos y su contraseña. En el servidor no cambia nada.
 - **Todo**: Configuración › Lectura y privacidad › Eliminar todos los datos. Hazlo **antes** de desinstalar: Windows quita los archivos de la aplicación, pero no las entradas del Administrador de credenciales.
 - **Un mensaje para siempre**: al eliminarlo de la papelera desaparece también del servidor y, por tanto, de todos tus dispositivos.
-- **La autorización**: elimina la contraseña de aplicación en la página de tu cuenta de Apple o Google. La aplicación no puede hacerlo.
+- **La autorización**: elimina la contraseña de aplicación en la página de tu cuenta de Apple o Google, o el permiso en la de tu cuenta de Microsoft. La aplicación no puede hacerlo.
 
 En un disco SSD ningún programa puede garantizar que un dato borrado no se pueda recuperar con herramientas especiales.
 

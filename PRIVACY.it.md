@@ -2,7 +2,7 @@
 
 [English](PRIVACY.md) · Italiano · [Español](PRIVACY.es.md)
 
-Versione del 30 dicembre 2026, valida per INIBIXA Mail 1.6.0 e successive.
+Versione del 30 dicembre 2026, valida per INIBIXA Mail 1.7.0 e successive.
 
 Autore e responsabile di questa informativa: Simone Donetto. Contatto: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
 
@@ -16,7 +16,7 @@ INIBIXA Mail è un programma di posta per Windows. Lavora sul tuo PC e parla dir
 |---|---|---|
 | Messaggi, bozze, indirizzi, firme, impostazioni | Archivio dell'app | Cifrato |
 | Allegati scaricati o da inviare | Cartella dell'app | Cifrati, uno per uno |
-| Password per le app, consensi, chiave dei dati | Gestione credenziali di Windows | Da Windows, legati al tuo utente |
+| Password degli account, consensi, chiave dei dati | Gestione credenziali di Windows | Da Windows, legati al tuo utente |
 | Copie di sicurezza di account, bozze e posta in uscita | Cartella dell'app | Cifrate |
 | Registro tecnico degli errori | Cartella dell'app | In chiaro, senza testi, indirizzi o password. Non viene mai inviato |
 
@@ -31,7 +31,9 @@ Restano fuori dalla cifratura:
 
 ## Con chi comunica l'app
 
-- **I servizi di posta che colleghi** (Apple, Google o un altro): per ricevere, inviare e ordinare la posta, sempre con una connessione cifrata. Ricevono ciò che ricevono da qualunque programma di posta, compreso il tuo indirizzo di rete. Mentre scrivi, la bozza si salva anche nella cartella Bozze del tuo account, prima dell'invio.
+- **I servizi di posta che colleghi** (Apple, Google, Microsoft o un altro): per ricevere, inviare e ordinare la posta, sempre con una connessione cifrata. Ricevono ciò che ricevono da qualunque programma di posta, compreso il tuo indirizzo di rete. Mentre scrivi, la bozza si salva anche nella cartella Bozze del tuo account, prima dell'invio.
+- **La pagina di accesso di Microsoft**, se colleghi un account Outlook, Hotmail o Live: entri lì, nel tuo browser, dove l'indirizzo che hai scritto è già pronto. L'app non vede mai la tua password: riceve l'indirizzo dell'account e un permesso per leggere e inviare la tua posta, e lo conserva in Gestione credenziali di Windows. Puoi toglierlo quando vuoi nella [pagina del tuo account Microsoft](https://microsoft.com/consent).
+- **Il dominio del tuo indirizzo**, quando aggiungi un account di un servizio che l'app non conosce già: per trovare i server giusti chiede informazioni sulla parte dopo la chiocciola al servizio DNS usato dal tuo PC e prova a collegarsi a quel dominio, con connessioni cifrate. In questa ricerca non manda il tuo indirizzo completo né la password.
 - **I siti che ospitano le immagini di un messaggio**, solo se scegli di mostrarle. Di base sono bloccate, perché dicono a chi scrive quando e da dove hai aperto il messaggio.
 - **I siti dei collegamenti che apri**: si aprono nel tuo browser, che segue le sue regole.
 - **Microsoft**: l'app si scarica e si aggiorna dal Microsoft Store. INIBIXA Mail è gratuita: non chiede pagamenti e non controlla licenze.
@@ -61,7 +63,7 @@ Leggi tutto dall'app: posta, bozze, firme e impostazioni. La posta è anche sul 
 - **Un account**: Impostazioni › Account › Scollega. Toglie da questo PC la sua posta, i suoi allegati e la sua password. Sul server non cambia nulla.
 - **Tutto**: Impostazioni › Lettura e privacy › Elimina tutti i dati. Fallo **prima** di disinstallare: Windows toglie i file dell'app, ma non le voci in Gestione credenziali.
 - **Un messaggio per sempre**: eliminandolo dal cestino sparisce anche dal server, quindi da tutti i tuoi dispositivi.
-- **L'autorizzazione**: elimina la password per le app dalla pagina del tuo account Apple o Google. L'app non può farlo.
+- **L'autorizzazione**: elimina la password per le app dalla pagina del tuo account Apple o Google, o il permesso da quella del tuo account Microsoft. L'app non può farlo.
 
 Su un disco SSD nessun programma può garantire che un dato cancellato non sia recuperabile con strumenti speciali.
 

@@ -2,7 +2,7 @@
 
 English · [Italiano](PRIVACY.it.md) · [Español](PRIVACY.es.md)
 
-Version of 30 December 2026, valid for INIBIXA Mail 1.6.0 and later.
+Version of 30 December 2026, valid for INIBIXA Mail 1.7.0 and later.
 
 Author and data controller for this policy: Simone Donetto, Italy. Contact: [inibixa.privacy@gmail.com](mailto:inibixa.privacy@gmail.com).
 
@@ -16,7 +16,7 @@ INIBIXA Mail is an email program for Windows. It works on your PC and talks dire
 |---|---|---|
 | Messages, drafts, addresses, signatures, settings | The app's archive | Encrypted |
 | Attachments, downloaded or waiting to be sent | The app's folder | Encrypted, one by one |
-| App passwords, sign-in consents, data key | Windows Credential Manager | By Windows, tied to your user account |
+| Account passwords, sign-in consents, data key | Windows Credential Manager | By Windows, tied to your user account |
 | Safety copies of accounts, drafts and outgoing mail | The app's folder | Encrypted |
 | Technical error log | The app's folder | Not encrypted, with no message text, addresses or passwords. It is never sent |
 
@@ -31,7 +31,9 @@ These are not covered by the encryption:
 
 ## Who the app talks to
 
-- **The mail services you connect** (Apple, Google or another): to receive, send and sort your mail, always over an encrypted connection. They receive what they would receive from any email program, including your network address. While you write, the draft is also saved in the Drafts folder of your account, before you send it.
+- **The mail services you connect** (Apple, Google, Microsoft or another): to receive, send and sort your mail, always over an encrypted connection. They receive what they would receive from any email program, including your network address. While you write, the draft is also saved in the Drafts folder of your account, before you send it.
+- **Microsoft's sign-in page**, if you connect an Outlook, Hotmail or Live account: you sign in there, in your browser, where the address you typed is already filled in. The app never sees your password: it receives the account's address and a permission to read and send your mail, and keeps it in Windows Credential Manager. You can withdraw it at any time on your [Microsoft account page](https://microsoft.com/consent).
+- **The domain of your address**, when you add an account from a service the app does not already know: to find the right servers it asks the DNS service used by your PC about the part after the @ sign and tries to connect to that domain, over encrypted connections. This search does not send your full address or your password.
 - **The sites that host the images in a message**, only if you choose to show them. They are blocked by default, because they tell the sender when and from where you opened the message.
 - **The sites of the links you open**: they open in your browser, which follows its own rules.
 - **Microsoft**: the app is downloaded and updated from the Microsoft Store. INIBIXA Mail is free: it asks for no payment and checks no license.
@@ -61,7 +63,7 @@ You read everything in the app: mail, drafts, signatures and settings. Your mail
 - **One account**: Settings › Accounts › Disconnect. This removes its mail, attachments and password from this PC. Nothing changes on the server.
 - **Everything**: Settings › Reading and privacy › Delete all data. Do this **before** uninstalling: Windows removes the app's files, but not the entries in Credential Manager.
 - **One message forever**: deleting it from the trash also removes it from the server, and so from all your devices.
-- **The authorization**: delete the app password on your Apple or Google account page. The app cannot do this for you.
+- **The authorization**: delete the app password on your Apple or Google account page, or the permission on your Microsoft account page. The app cannot do this for you.
 
 On an SSD, no program can guarantee that deleted data cannot be recovered with special tools.
 
